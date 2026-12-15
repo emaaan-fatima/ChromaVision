@@ -1,10 +1,4 @@
 // models.js
-// Loads the three model files (models/id3.json, naive_bayes.json, svm.json) and colours images.
-// Same steps as colorize.py:
-//   1. every pixel gets a score for each colour class (model_scores)
-//   2. hard mode: best class -> its palette colour
-//      soft mode: softmax(scores / T), sharpen with power 1/A, blend the palette colours
-//   3. blur the colour map with a small box (meta.smooth_ab_box)
 
 const ChromaModels = (() => {
   // Turn the loaded JSON into fast typed arrays once, so colouring is quick.

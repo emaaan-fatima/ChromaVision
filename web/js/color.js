@@ -1,8 +1,4 @@
 // color.js
-// Colour maths and image resizing, written to give the same numbers as the Python side:
-//   rgbToLab / labToRgb  = skimage.color.rgb2lab / lab2rgb  (sRGB, D65 white)
-//   resizeRGB / resizePlane = PIL Image.resize(..., Image.BILINEAR)
-// Everything here works on plain typed arrays, one number per pixel per channel.
 
 const ChromaColor = (() => {
   // sRGB (linear) -> XYZ matrix and its inverse (same numbers skimage uses)

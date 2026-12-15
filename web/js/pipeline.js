@@ -1,7 +1,4 @@
 // pipeline.js
-// The full colouring of one image, same as colorize_image() in colorize.py:
-//   full size RGB -> shrink to 128 px -> L -> features -> model -> colour map (a,b)
-//   -> enlarge colour map to full size -> combine with the ORIGINAL full size L -> RGB
 
 const ChromaPipeline = (() => {
   // Python's round() rounds halves to the even number (2.5 -> 2), so we do the same
