@@ -1,0 +1,10 @@
+model,mode,pixel accuracy %,close colour %,macro F1,colour error (ab MAE),PSNR dB,colorfulness
+id3,hard,13.169,54.151,0.06,10.695,21.597,13.649
+id3,soft,13.169,57.337,0.06,9.914,22.493,12.343
+naive_bayes,hard,11.59,36.288,0.046,15.235,18.478,22.538
+naive_bayes,soft,11.59,51.275,0.046,11.067,21.509,14.468
+svm,hard,15.759,50.703,0.072,12.103,20.233,17.487
+svm,soft,15.759,57.325,0.072,9.989,22.179,12.929
+baseline: leave gray,-,,58.071,,10.395,22.32,0.0
+baseline: most common class,-,16.062,58.182,0.009,,,
+real photos,-,,,,,,16.44
